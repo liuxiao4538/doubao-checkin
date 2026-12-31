@@ -190,3 +190,5 @@ make check
 ## License
 
 MIT
+
+<!-- fork initialized 2026-12-31 -->
